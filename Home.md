@@ -1,0 +1,1 @@
+Welcome to Midgard's wiki!
