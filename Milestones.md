@@ -6,6 +6,6 @@ On this page will be shown the progress made over time.
 | :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
 | [![](https://imgur.com/4B94WGo.jpg)](https://imgur.com/4B94WGo.jpg) | [![](https://imgur.com/fhZFx4g.jpg)](https://imgur.com/fhZFx4g.jpg) |
 
-| Textured (5 levels)                                                 |
-| :-----------------------------------------------------------------: |
-| [![](https://imgur.com/1S46vgJ.jpg)](https://imgur.com/1S46vgJ.jpg) |
+| Textured (5 levels)                                                 | Corresponding generated texture                                     |
+| :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
+| [![](https://imgur.com/1S46vgJ.jpg)](https://imgur.com/1S46vgJ.jpg) | [![](https://imgur.com/0JLh1Ns.jpg)](https://imgur.com/0JLh1Ns.jpg) |
