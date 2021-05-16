@@ -1,0 +1,11 @@
+On this page will be shown the progress made over time.
+
+## 2021-05-16
+
+| Untextured                         | Untextured wireframe               |
+| :--------------------------------: | :--------------------------------: |
+| ![](https://imgur.com/4B94WGo.jpg) | ![](https://imgur.com/fhZFx4g.jpg) |
+
+| Textured (5 levels)                |
+| :--------------------------------: |
+| ![](https://imgur.com/1S46vgJ.jpg) |
