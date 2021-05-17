@@ -9,3 +9,9 @@ On this page will be shown the progress made over time.
 | Textured (5 levels)                                                 | Corresponding generated texture                                     |
 | :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
 | [![](https://imgur.com/1S46vgJ.jpg)](https://imgur.com/1S46vgJ.jpg) | [![](https://imgur.com/0JLh1Ns.jpg)](https://imgur.com/0JLh1Ns.jpg) |
+
+## 2021-05-17
+
+| Gradient colors (5 levels)                                          | Corresponding generated texture                                     |
+| :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
+| [![](https://imgur.com/Kj7BMNc.jpg)](https://imgur.com/Kj7BMNc.jpg) | [![](https://imgur.com/47IkWbC.jpg)](https://imgur.com/47IkWbC.jpg) |
