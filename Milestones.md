@@ -15,3 +15,9 @@ On this page will be shown the progress made over time.
 | Gradient colors (5 levels)                                          | Corresponding generated texture                                     |
 | :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
 | [![](https://imgur.com/Kj7BMNc.jpg)](https://imgur.com/Kj7BMNc.jpg) | [![](https://imgur.com/47IkWbC.jpg)](https://imgur.com/47IkWbC.jpg) |
+
+## 2021-05-28
+
+| Slope map                                                           | Corresponding texture                                               |
+| :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
+| [![](https://imgur.com/96pYJUl.jpg)](https://imgur.com/96pYJUl.jpg) | [![](https://imgur.com/MMoh6VC.jpg)](https://imgur.com/MMoh6VC.jpg) |
