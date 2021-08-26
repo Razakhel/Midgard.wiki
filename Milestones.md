@@ -18,6 +18,6 @@ On this page will be shown the progress made over time.
 
 ## 2021-05-28
 
-| Slope map                                                           | Corresponding texture                                               |
+| Slope map                                                           | Corresponding generated texture                                     |
 | :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
 | [![](https://imgur.com/96pYJUl.jpg)](https://imgur.com/96pYJUl.jpg) | [![](https://imgur.com/MMoh6VC.jpg)](https://imgur.com/MMoh6VC.jpg) |
