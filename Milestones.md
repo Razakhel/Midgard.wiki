@@ -21,3 +21,9 @@ On this page will be shown the progress made over time.
 | Slope map                                                           | Corresponding generated texture                                     |
 | :-----------------------------------------------------------------: | :-----------------------------------------------------------------: |
 | [![](https://imgur.com/96pYJUl.jpg)](https://imgur.com/96pYJUl.jpg) | [![](https://imgur.com/MMoh6VC.jpg)](https://imgur.com/MMoh6VC.jpg) |
+
+## 2021-08-26
+
+| Sun & fog                                                           |
+| :-----------------------------------------------------------------: |
+| [![](https://imgur.com/u37DbIK.jpg)](https://imgur.com/u37DbIK.jpg) |
